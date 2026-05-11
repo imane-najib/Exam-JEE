@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="7dfd7dcf-08cb-42e9-8f8e-accec1e7d5da" name="Changes" comment="Service,mappers,DTOS,Web implementation">
+      <change beforePath="$PROJECT_DIR$/.gitattributes" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.mvn/wrapper/maven-wrapper.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mvnw" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mvnw.cmd" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/najib/imane/najibimane/BackendApplication.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/najib/imane/najibimane/Exceptions/CustomerNotFoundException.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/najib/imane/najibimane/dtos/ClientDTO.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/najib/imane/najibimane/dtos/ContratAssDTO.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/najib/imane/najibimane/dtos/ContratAutoDTO.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/najib/imane/najibimane/dtos/ContratHabDTO.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/najib/imane/najibimane/dtos/ContratSanteDTO.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/najib/imane/najibimane/dtos/PaiementDTO.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/najib/imane/najibimane/entities/Client.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/najib/imane/najibimane/entities/ContratAss.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/najib/imane/najibimane/entities/Contrat_automobile.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/najib/imane/najibimane/entities/Contrat_habitation.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/najib/imane/najibimane/entities/Contrat_sante.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/najib/imane/najibimane/entities/paiement.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/najib/imane/najibimane/enums/NCouv.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/najib/imane/najibimane/enums/TypeLog.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/najib/imane/najibimane/enums/TypePai.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/najib/imane/najibimane/enums/contratStatus.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/najib/imane/najibimane/mappers/MappersImpl.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/najib/imane/najibimane/respositories/ClientRepository.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/najib/imane/najibimane/respositories/ContratAssRepository.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/najib/imane/najibimane/respositories/PaiementRepository.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/najib/imane/najibimane/services/ServiceImpl.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/najib/imane/najibimane/services/serviceInt.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/najib/imane/najibimane/web/CustomerRestController.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/application.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/najib/imane/najibimane/BackendApplicationTests.java" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Enum" />
+        <option value="Interface" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;imane-najib&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/imane-najib/Exam-JEE&quot;,
+    &quot;accountId&quot;: &quot;a7c19de5-fc4a-4cd9-a055-35212e46b303&quot;
+  }
+}</component>
+  <component name="MavenImportPreferences">
+    <option name="generalSettings">
+      <MavenGeneralSettings>
+        <option name="mavenHomeTypeForPersistence" value="WRAPPER" />
+      </MavenGeneralSettings>
+    </option>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 7
+}</component>
+  <component name="ProjectId" id="3DXCbxPpFWctyUj202W0L1RMX7l" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RequestMappingsPanelOrder0": "0",
+    "RequestMappingsPanelOrder1": "1",
+    "RequestMappingsPanelWidth0": "75",
+    "RequestMappingsPanelWidth1": "75",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "Spring Boot.BackendApplication.executor": "Run",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true",
+    "nodejs_package_manager_path": "npm",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CreateClassDialog.RecentsKey">
+      <recent name="najib.imane.najibimane.Exceptions" />
+      <recent name="najib.imane.najibimane.enums" />
+    </key>
+  </component>
+  <component name="RunManager">
+    <configuration default="true" type="JetRunConfigurationType">
+      <module name="backend" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="KotlinStandaloneScriptRunConfigurationType">
+      <module name="backend" />
+      <option name="filePath" />
+      <method v="2" />
+    </configuration>
+    <configuration name="BackendApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="najibimane" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="najib.imane.najibimane.BackendApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-2fc7cc6b9a17-intellij.indexing.shared.core-IU-253.31033.145" />
+        <option value="bundled-js-predefined-d6986cc7102b-9b0f141eb926-JavaScript-IU-253.31033.145" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="7dfd7dcf-08cb-42e9-8f8e-accec1e7d5da" name="Changes" comment="" />
+      <created>1778419106530</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1778419106530</updated>
+      <workItem from="1778419109024" duration="10420000" />
+      <workItem from="1778492210963" duration="51000" />
+    </task>
+    <task id="LOCAL-00001" summary="test DAO avec modif dans contratass">
+      <option name="closed" value="true" />
+      <created>1778488089553</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1778488089553</updated>
+    </task>
+    <task id="LOCAL-00002" summary="Service,mappers,DTOS,Web implementation">
+      <option name="closed" value="true" />
+      <created>1778491378599</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1778491378599</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="test DAO avec modif dans contratass" />
+    <MESSAGE value="Service,mappers,DTOS,Web implementation" />
+    <option name="LAST_COMMIT_MESSAGE" value="Service,mappers,DTOS,Web implementation" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="java-method">
+          <url>file://$PROJECT_DIR$/src/main/java/najib/imane/najibimane/services/ServiceImpl.java</url>
+          <line>26</line>
+          <properties class="najib.imane.najibimane.services.ServiceImpl">
+            <option name="EMULATED" value="true" />
+            <option name="WATCH_EXIT" value="false" />
+          </properties>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+</project>
