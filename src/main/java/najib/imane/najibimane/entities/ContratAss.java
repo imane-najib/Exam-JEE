@@ -28,6 +28,6 @@ public abstract class ContratAss {
     private double taux_couver;
     @ManyToOne
     private Client client;
-    @OneToMany(mappedBy = "credit",fetch = FetchType.LAZY)
+    @OneToMany(mappedBy = "contratAss",fetch = FetchType.LAZY)
     private List<paiement> paiements;
 }
