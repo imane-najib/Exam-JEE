@@ -8,5 +8,6 @@ import org.springframework.data.repository.query.Param;
 import java.util.List;
 
 public interface ClientRepository extends JpaRepository<Client, Long> {
-
+    @Query("select c from Client c where c.Name like :kw")
+    List<Client> searchCustomer(@Param("kw") String keyword);
 }
